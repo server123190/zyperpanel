@@ -72,7 +72,7 @@ ZyperPanel consists of two components that work together:
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/server123190/ZyperPanel-v2/zyperpanel67
+   git clone https://github.com/server123190/zyperpanel/zyperpanel67
    cd zyperpanel67
    ```
 
@@ -174,7 +174,7 @@ The ZyperPanel Daemon is a lightweight Node.js service that runs on your game se
 
 ```bash
 # Clone the daemon repository
-git clone https://github.com/ZyperPanel-v2/daemon.git
+git clone https://github.com/zyperpanel/daemon.git
 cd daemon
 
 # Install dependencies
